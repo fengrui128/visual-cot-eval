@@ -92,4 +92,6 @@ def print_summary(results: List[Dict]) -> None:
     print(f"  Grounding rate     : {gr.get('mean', 'n/a'):.4f}  (std {gr.get('std', 0):.4f})")
     if co:
         print(f"  Consistency score  : {co.get('mean', 'n/a'):.4f}  (std {co.get('std', 0):.4f})")
+    else:
+        print(f"  Consistency score  : not computed (run with consistency checker)")
     print()
